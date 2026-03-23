@@ -19,3 +19,4 @@ Protótipo:
 (https://github.com/user-attachments/files/26169044/Assinar-Feira.pdf)
 
 Vídeo:
+(https://drive.google.com/file/d/1A1k_1l09bZNKl8jItlDH2BRPlM2rm4Gm/view?usp=sharing)
