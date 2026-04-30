@@ -4,7 +4,7 @@
 Fluxo principal do sistema.
 
 ## Diagrama de Sequência
-(imagem)
+![Diagrama de Sequência](https://github.com/user-attachments/assets/1cadddf9-57e2-4446-8610-bf131357da4c)
 
 ## Diagrama de Classes de Projeto
 (imagem)
