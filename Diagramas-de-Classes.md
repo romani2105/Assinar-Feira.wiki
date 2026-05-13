@@ -3,7 +3,7 @@ https://drive.google.com/file/d/15griOiQQV4C77bYqjF_sQ84ZA27DjLA_/view?usp=shari
 
 Diagrama de Classes (Domínio)
 
-![Diagrama de Classes](https://github.com/user-attachments/assets/ff61b55a-34f8-4510-952a-ed1d6eeb5bb0)
+![Diagrama de Classes](https://github.com/user-attachments/assets/1f80a1a8-b72e-47b6-9a04-239bfc325f02)
 
 Diagrama de Classes de Projeto
 
