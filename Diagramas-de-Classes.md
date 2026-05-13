@@ -7,5 +7,5 @@ Diagrama de Classes (Domínio)
 
 Diagrama de Classes de Projeto
 
-![Diagrama de Classes de Projeto](https://github.com/user-attachments/assets/fc9714be-1990-487a-bcc6-9b51524d150f)
+![Diagrama de Classes de Projeto](https://github.com/user-attachments/assets/99f27e4a-9a90-4b3c-8709-a6cb3a1f1396)
 
